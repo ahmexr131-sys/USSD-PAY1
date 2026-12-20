@@ -1,1 +1,1 @@
-# USSD-PAY1
+# USSD-PAY
